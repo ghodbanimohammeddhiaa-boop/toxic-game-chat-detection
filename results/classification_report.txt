@@ -1,0 +1,25 @@
+Evaluation split: CONDA_valid.csv (separate labelled validation set)
+Training rows: 26921
+Validation rows: 8974
+Vocabulary size: 7504
+Accuracy: 0.919211
+Toxic precision: 0.908266
+Toxic recall: 0.768443
+Toxic F1-score: 0.832525
+
+Validation messages also seen in training: 0.3595
+Unseen-only subset (5748 rows): precision 0.893204, recall 0.742734, F1 0.811049
+
+Confusion matrix (rows=actual; columns=predicted; order=not_toxic,toxic):
+[[6447  182]
+ [ 543 1802]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+   not_toxic       0.92      0.97      0.95      6629
+       toxic       0.91      0.77      0.83      2345
+
+    accuracy                           0.92      8974
+   macro avg       0.92      0.87      0.89      8974
+weighted avg       0.92      0.92      0.92      8974
